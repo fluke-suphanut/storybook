@@ -48,11 +48,11 @@ A results line reads like this (example wording, not a real result):
 ลดเวลาลง 40% ✅ [E-3]
 ```
 
-`40%` is the claim, ✅ says it was counted from real data, and `[E-3]` is the evidence entry behind it.
+It means "cut the time by 40%". `40%` is the claim, ✅ says it was counted from real data, and `[E-3]` is the evidence entry behind it.
 
 ## Limits
 
-- The text is in Thai.
+- The project write-ups and demo captions are in Thai; this README is in English.
 - The evidence entries (`[E-n]`) are kept on the owner's machine and are not in this repository, so a reader cannot check them here.
 - The demo images are drawings with made-up values. They are not screenshots of the real systems, and their numbers are not results.
 - `ไม่พบหลักฐาน` means no evidence was found. It does not mean the thing did not happen.
@@ -62,45 +62,37 @@ A results line reads like this (example wording, not a real result):
 
 No licence file has been added yet, so normal copyright applies.
 
-## ภาษาไทย
+## Index
 
-ชุดเอกสารนี้บันทึกงานของเจ้าของงานเป็น Project พร้อมผลลัพธ์และข้อจำกัด ทุก Project มีไฟล์ชุดเดียวกัน เริ่มอ่านจาก `README.md` ของแต่ละ Project และคอลัมน์สถานะสรุปจากหัวข้อสถานะของ Project นั้น
+Each project folder holds the same set of files. Start with the project's `README.md`. The status column summarizes the status section of that project.
 
-## วิธีอ่าน
+### Work at the company
 
-- ✅ หมายถึงนับจากข้อมูลจริงด้วยคำสั่งที่รันซ้ำได้
-- ⚠️ หมายถึงอ่านจากเอกสาร ประมาณการ อนุมาน หรือเป็นผลที่เครื่องมือรายงานเอง
-- `[E-n]` คือรหัสหลักฐานที่เก็บแยกไว้ในเครื่องของเจ้าของงาน
-- `ไม่พบหลักฐาน` หมายถึงยังไม่มีหลักฐานยืนยัน ไม่ได้แปลว่าไม่เกิดขึ้น
-
-งานทีมระบุแยกจากส่วนที่พิสูจน์ได้ว่าเจ้าของงานทำ ทุก Project บอกว่า AI agent ลงมือส่วนใด และจำนวน commit ไม่ถูกใช้เป็นหลักฐานของผลงาน
-
-## งานในองค์กร
-
-| Project | เนื้อหา | สถานะ |
+| Project | What it is | Status |
 |---|---|---|
-| [ECM](projects/ecm/README.md) | ระบบจัดการเอกสารองค์กรที่ทีมสร้างเอง | ขึ้น prod ตาม gitops ยังไม่ยืนยันการตัดระบบเดิม |
-| [OCR](projects/ocr/README.md) | อ่านเอกสารสแกน สกัดค่าด้วย LLM และให้คนตรวจก่อนส่งออก | pilot |
-| [Call Scoring](projects/call-scoring/README.md) | ตรวจคุณภาพการโทรด้วยการถอดเสียงและ LLM | ขึ้น production |
-| [GPU Platform](projects/gpu-platform/README.md) | งานดูแลและใช้เครื่อง GPU ที่ใช้ร่วมกันหลายทีม | ดำเนินอยู่ |
-| [Model Gateway](projects/model-gateway/README.md) | ต้นแบบ gateway ของ LLM และงานดูแลชั้น LiteLLM ที่รันจริง | ต้นแบบและงานดูแล |
-| [Number Extraction](projects/number-extraction/README.md) | ตัดเบอร์โทรจากบันทึกการติดตามและให้ QC อนุมัติ | เคยขึ้นแพลตฟอร์มภายใน |
-| [Auto Assign](projects/auto-assign/README.md) | ต้นแบบจัดงานบังคับคดีด้วย optimization | ไม่พบการใช้งานจริง |
-| [Data Chatbot](projects/data-chatbot/README.md) | ต้นแบบ chatbot ที่ตอบจาก Data Warehouse | ต้นแบบ |
-| [Propensity to Pay](projects/propensity-to-pay/README.md) | ต้นแบบโมเดลจัดลำดับการติดตามหนี้ | ไม่พบการใช้งาน production |
-| [Speech ASR](projects/speech-asr/README.md) | งาน ASR ภาษาไทยที่ฝั่ง Mac มีหลักฐานจำกัด ส่วนใหญ่เป็นข้อมูลจากสรุปผลงาน | ยืนยันไม่ได้จาก Mac |
-| [Garment ERP](projects/garment-erp/README.md) | ระบบ ERP บนเว็บของโรงงานผลิตเสื้อที่ทีมสร้าง เจ้าของงานร่วมช่วงฝึกงานปี 2024 | ไม่พบการใช้งานจริง |
+| [ECM](projects/ecm/README.md) | The company's in-house document management platform, built by the team | In production per GitOps; retirement of the old system not yet confirmed |
+| [OCR](projects/ocr/README.md) | Reads scanned forms, extracts values with an LLM, and has a person review them before export | Pilot |
+| [Call Scoring](projects/call-scoring/README.md) | Call-quality scoring with speech-to-text and an LLM | In production |
+| [GPU Platform](projects/gpu-platform/README.md) | Running and using a GPU server shared by several teams | Ongoing |
+| [Model Gateway](projects/model-gateway/README.md) | An LLM gateway prototype, and upkeep of the LiteLLM layer in production | Prototype and upkeep |
+| [Number Extraction](projects/number-extraction/README.md) | Pulls phone numbers from collection notes for QC staff to approve | Ran on the internal platform |
+| [Auto Assign](projects/auto-assign/README.md) | Prototype that assigns enforcement work with optimization | No production use found |
+| [Data Chatbot](projects/data-chatbot/README.md) | Prototype chatbot that answers from the data warehouse | Prototype |
+| [Propensity to Pay](projects/propensity-to-pay/README.md) | Prototype model that ranks debt-collection follow-ups | No production use found |
+| [Speech ASR](projects/speech-asr/README.md) | Thai speech recognition work; little evidence on this computer, mostly from a work summary | Cannot be confirmed from this computer |
+| [Garment ERP](projects/garment-erp/README.md) | A team-built web ERP for a garment factory; the owner joined during a 2024 internship | No production use found |
 
-## เครื่องมือและงานอื่น
+### Tools and other work
 
-| Project | เนื้อหา | สถานะ |
+| Project | What it is | Status |
 |---|---|---|
-| [Property Search](projects/property-search/README.md) | หาราคาขายจากเว็บประกาศอสังหาสาธารณะ | ไม่พบการใช้งานจริง |
-| [Agent Dispatch](projects/agent-dispatch/README.md) | เครื่องมือส่วนตัวสำหรับสั่ง AI agent ผ่าน Lark | bot หยุดอยู่ รุ่นถัดไปยังไม่ merge |
-| [MLOps Skeleton](projects/mlops-skeleton/README.md) | proof of concept ส่วนตัวของวงจร MLOps | POC |
-| [Restaurant Stock](projects/restaurant-stock/README.md) | ต้นแบบเว็บแอปจัดการสต็อกร้านอาหารหลายสาขา | ต้นแบบ MVP |
-| [Avatar APIs](projects/avatar-apis/README.md) | ต้นแบบ API สร้างวิดีโอคนพูดจากรูปและเสียง | ต้นแบบ |
-| [Early RAG](projects/early-rag/README.md) | งานทดลอง RAG ยุคแรก | งานทดลอง |
-## ภาพจำลองหน้าจอ
+| [Property Search](projects/property-search/README.md) | Finds asking prices on public property listing sites | No production use found |
+| [Agent Dispatch](projects/agent-dispatch/README.md) | Personal tool that starts AI agents from Lark chat | Bot stopped; next version not merged |
+| [MLOps Skeleton](projects/mlops-skeleton/README.md) | Personal proof of concept of an MLOps lifecycle | Proof of concept |
+| [Restaurant Stock](projects/restaurant-stock/README.md) | Prototype web app for stock across restaurant branches | MVP prototype |
+| [Avatar APIs](projects/avatar-apis/README.md) | Prototype API that makes talking-head video from a photo and audio | Prototype |
+| [Early RAG](projects/early-rag/README.md) | Early retrieval-augmented generation experiments | Experiment |
 
-ภาพหน้าจอและ flow ของทุก Project ยกเว้น Garment ERP ที่ใช้ข้อมูลสมมติอยู่ใน [demo/README.md](demo/README.md)
+### Demo screens
+
+Drawn screens and system flows with made-up data for every project except Garment ERP are in [demo/README.md](demo/README.md).
