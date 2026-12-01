@@ -93,7 +93,6 @@ projects/<project>/   six Markdown files per project (17 projects)
 demo/README.md        the drawn screens, grouped by project
 demo/media/           three JPEG drawings per project: screen, result, flow
 docs/superpowers/     the design spec and plan for a Thai CV built from these write-ups
-docs/banner.png       banner image (not shown in this README)
 ```
 
 ### Index
