@@ -175,6 +175,6 @@ This is a personal project. Open an issue to report a bug or suggest a change.
 
 ## License & Ownership
 
-No licence file has been added yet, so normal copyright applies.
+No licence file; all rights reserved by the author.
 
 Maintained by fluke-suphanut.
